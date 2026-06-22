@@ -1,0 +1,2 @@
+# analisando_prevendo_series_temporais
+Analisando séries temporais
